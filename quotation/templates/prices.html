@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Price list - Quotation Software</title>
+</head>
+<body>
+  <main>
+    <h1>Price list</h1>
+    <p><a href="/">Home</a></p>
+    {% if error %}
+    <p role="alert">The price list could not be loaded. {{ error }}</p>
+    {% elif not products %}
+    <p>No products in the price list yet.</p>
+    {% else %}
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Unit</th>
+          <th scope="col">Unit price</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for product in products %}
+        <tr>
+          <td>{{ product.name }}</td>
+          <td>{{ product.unit }}</td>
+          <td>{{ product.unit_price|price }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% endif %}
+  </main>
+</body>
+</html>
