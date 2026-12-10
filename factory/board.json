@@ -16,6 +16,23 @@
       "decision": "APPROVE",
       "note": "",
       "updated": "2026-12-10T11:34:02Z"
+    },
+    {
+      "id": "002-price-list",
+      "title": "Price list from CSV",
+      "branch": "factory/002-price-list",
+      "stage": "merged",
+      "round": 1,
+      "reviews": {
+        "security": "PASS",
+        "ux": "PASS",
+        "ui": "PASS",
+        "code": "PASS"
+      },
+      "history": [],
+      "decision": "APPROVE",
+      "note": "",
+      "updated": "2026-12-10T11:47:25Z"
     }
   ]
 }
