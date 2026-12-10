@@ -1,1 +1,21 @@
-{ "jobs": [] }
+{
+  "jobs": [
+    {
+      "id": "001-project-scaffold",
+      "title": "Project scaffold",
+      "branch": "factory/001-project-scaffold",
+      "stage": "merged",
+      "round": 1,
+      "reviews": {
+        "security": "PASS",
+        "ux": "PASS",
+        "ui": "PASS",
+        "code": "PASS"
+      },
+      "history": [],
+      "decision": "APPROVE",
+      "note": "",
+      "updated": "2026-12-10T11:34:02Z"
+    }
+  ]
+}
