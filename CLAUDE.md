@@ -4,14 +4,14 @@ Software that makes pricing and quoting easier.
 
 ## Stack
 
-Not chosen yet. The repo starts empty. The first factory job (see
-`factory/backlog.md`) picks the language and framework and **must update this
-section** with:
+- Language and framework: Python 3 + Flask (server-rendered Jinja templates), tests with pytest
+- Install command: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`
+- Test command: `.venv/bin/python -m pytest`
+- Run command: `.venv/bin/python app.py` (listens on `PORT`, default 5000)
 
-- Language and framework:
-- Install command:
-- Test command:
-- Run command:
+Layout: app factory `create_app()` in `quotation/__init__.py`, templates in
+`quotation/templates/`, tests in `tests/` using Flask's test client (fixture
+`client` in `tests/conftest.py`). Pin dependencies in `requirements.txt`.
 
 Every factory agent reads this file to learn the language, test command and
 conventions, so keep it short and current.
